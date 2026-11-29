@@ -1,0 +1,6 @@
+version: 1
+project: photo-etl
+remote: https://github.com/Pepegakac123/photo-etl.git
+skills:
+  include:
+    - google-gemini/gemini-skills:gemini-interactions-api
